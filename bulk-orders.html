@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><title>Bulk orders and contact | The Savory Basket</title><meta name="description" content="Send a bulk order enquiry to The Savory Basket, Malad West, on WhatsApp, or call us."><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Hind:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="index.html">The Savory Basket</a><nav><a href="index.html">Home</a><a href="range.html">Our range</a><a href="bulk-orders.html" aria-current="page">Bulk orders</a><a class="btn" data-link="whatsapp">WhatsApp us</a></nav></div></header>
+<main><div class="wrap"><section class="two">
+<div><h1 style="font-size:2.6rem;margin-bottom:10px">Bulk orders</h1><p class="note" style="margin:0 0 20px">Tell us what you need. Sending opens WhatsApp with your message ready, and you can edit it before you send.</p>
+<form id="form"><label>Your name<input name="name" required autocomplete="name"></label>
+<label>What would you like?<textarea name="items" rows="3" required placeholder="For example: sweets for gift boxes"></textarea></label>
+<label>Quantity or number of boxes<input name="qty" required></label>
+<label>Needed by (optional)<input name="date" type="date"></label>
+<button class="btn" type="submit">Send on WhatsApp</button><p id="status" class="note" role="status"></p></form></div>
+<div><h2>Contact</h2><p>Bulk orders: <a data-link="phone" data-text="phoneDisplay"></a></p><p data-text="address"></p><p data-text="hours" data-fallback="Please call to confirm opening hours."></p>
+<div class="row"><a class="btn" data-link="phone">Call us</a><a class="btn alt" data-link="whatsapp">WhatsApp</a></div>
+<iframe id="map" title="Map showing The Savory Basket in Malad West" loading="lazy"></iframe></div>
+</section></div></main>
+<footer><div class="wrap"><div class="row"><span data-text="address"></span><a data-link="phone" data-text="phoneDisplay"></a><a data-link="instagram">Instagram</a><a data-link="email" data-text="email"></a></div><div>© <span class="yr"></span> The Savory Basket. Website built as a student project with the owner’s permission.</div></div></footer>
+<script src="config.js"></script><script src="script.js"></script></body></html>
